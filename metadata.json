@@ -1,0 +1,6 @@
+{
+  "name": "PLASTIC TIDE: HUNGRY OCEAN",
+  "description": "A Hungry Shark-inspired underwater HTML5 Canvas arcade game where a single plastic bottle evolves into a microplastic swarm across a 75-second ocean tide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
